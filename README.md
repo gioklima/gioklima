@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Olá, bem-vindo(a) ao meu repositório pessoal!
 
-<!--
-**gioklima/gioklima** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou **estudante do curso Técnico em Informática no Senac Tatuapé** e, assim como um repositório no GitHub organiza códigos e projetos, este espaço representa meu caminho de aprendizado e evolução na área de tecnologia.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Sobre mim
+- 🎓 Atualmente estudando **Técnico em Informática**  
+- 🔧 Interesse em **hardware** e funcionamento dos computadores  
+- 🎮 Apaixonado por **jogos**  
+- 🏃‍♂️ Gosto de praticar **esportes**  
+- 💡 Tenho interesse em seguir carreira tanto na área de **programação** quanto de **hardware**  
+
+---
+
+## 🎯 Objetivo acadêmico
+Meu próximo passo é cursar **Engenharia da Computação**, unindo teoria e prática para aprofundar meus conhecimentos em tecnologia.  
+
+---
+
+📂 *Assim como um repositório em constante atualização, sigo evoluindo a cada commit da minha jornada acadêmica e profissional.*
+
