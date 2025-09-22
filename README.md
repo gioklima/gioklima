@@ -1,3 +1,6 @@
+
+![](banner.jpg)
+
 # 👨‍💻 Sobre mim  
 
 Olá! Meu nome é Giovanna Lima e sou **estudante do curso Técnico em Informática no Senac Tatuapé**.  
@@ -29,4 +32,4 @@ Vejo a Engenharia da Computação como a oportunidade de integrar as duas áreas
 
 ✨ *Este espaço no GitHub é o meu ambiente de versionamento pessoal, onde documento meu progresso, compartilho projetos e deixo registrado o caminho que trilho rumo à Engenharia da Computação.*  
 
-![](banner.jpg)
+
