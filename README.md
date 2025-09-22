@@ -1,6 +1,7 @@
 
 ![](banner.jpg)
 
+<h1 align="center">SEJA BEM VINDO AO MEU GITHUB</h1>
 # 👨‍💻 Sobre mim  
 
 Olá! Meu nome é Giovanna Lima e sou **estudante do curso Técnico em Informática no Senac Tatuapé**.  
