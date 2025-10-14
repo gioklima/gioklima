@@ -1,7 +1,7 @@
 
 ![9582bb1110f9c6cdb6824099b2ee9428](https://github.com/user-attachments/assets/1bec5f8b-85fd-466c-8ad0-aa434d712480)
 <h1 align="center">SEJA BEM VINDO AO MEU GITHUB</h1>
-# 👨‍💻 Sobre mim  
+## 👨‍💻 Sobre mim  
 
 Olá! Meu nome é Giovanna Lima e sou **estudante do curso Técnico em Informática no Senac Tatuapé**.  
 Gosto de pensar na minha jornada como um grande **repositório em constante desenvolvimento**, onde cada aprendizado é um novo *commit* que adiciona valor ao meu projeto pessoal e profissional.  
